@@ -1,13 +1,51 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.steps {
+  margin-top: 50px;
+  padding-top: 25px;
+  width: 500px;
+  height: 250px;
+  background-color: #f4f4f4;
+  position: absolute;
+  left: 20%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.numbers {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.numbers div {
+  cursor: pointer;
+  font-size: 18px;
+  width: 40px;
+  height: 40px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.numbers div.active {
+  background-color: bisque;
+}
+.btn {
+  display: flex;
+  gap: 55px;
+}
+
+.btn button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: aquamarine;
+}
+
+.btn button:hover,
+.btn button:active {
+  background-color: blue;
+  color: #f4f4f4;
 }
